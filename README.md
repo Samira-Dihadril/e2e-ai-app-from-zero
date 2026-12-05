@@ -17,3 +17,6 @@ cp .env.example .env    # then paste your GEMINI_API_KEY
 ## Steps
 
 Each step lives in its own folder and runs on its own. The list grows as the project grows.
+## Workflow
+
+Every change goes through a pull request. The main branch is protected.
